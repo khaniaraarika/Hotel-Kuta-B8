@@ -1,0 +1,1 @@
+var json_building_hotel_1 = {"type":"FeatureCollection","name":"building_hotel_1","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"full_id":"n11966027744","osm_id":"11966027744","osm_type":"node","entrance":"main"},"geometry":{"type":"Point","coordinates":[115.1669307,-8.7402994]}}]}
